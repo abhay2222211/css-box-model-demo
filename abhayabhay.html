@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Box Model Demo</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: #f4ffff;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    h1{
+        color: #1e3a8a;
+        margin-bottom: 30px;
+    }
+
+    .box{
+        width: 280px;
+        height: 180px;
+        padding: 15px;
+        margin: auto;
+        border: 3px solid #2563eb;
+
+        background: #a7e9f7;
+        border-radius: 12px;
+
+        box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+
+        text-align: left;
+    }
+
+    .box h3{
+        margin-top: 0;
+        color: #0f172a;
+    }
+
+    .box p{
+        font-size: 13px;
+        color: #333;
+        line-height: 1.5;
+    }
+    input[type="submit"] {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(41, 56, 41);
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Box Model Demo</h1>
+
+<div class="box">
+    <h3>Welcome Students</h3>
+
+    <p>
+        This box demonstrates Border, Margin, Padding,
+        Width, Height, Border Radius and Box Shadow.
+    </p>
+</div>
+<br><br>
+<form>
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
